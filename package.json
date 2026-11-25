@@ -1,0 +1,14 @@
+{
+  "name": "secure-valt",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace client run dev\" \"npm --workspace server start\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
