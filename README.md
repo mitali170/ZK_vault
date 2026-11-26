@@ -1,4 +1,4 @@
-# Secure Valt
+# ZK Vault – Zero-Knowledge Secure File Storage
 
 A secure vault application built entirely in JavaScript.
 
